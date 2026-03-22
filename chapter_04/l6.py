@@ -1,0 +1,3 @@
+# OOP developers generally think of programs as...
+
+# Ans: ...modelling the real world with objects

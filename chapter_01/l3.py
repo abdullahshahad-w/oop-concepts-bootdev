@@ -1,0 +1,3 @@
+# The primary goal of OOP is to...
+
+# Ans: ...write cleaner code
